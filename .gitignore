@@ -29,12 +29,6 @@ nimbus
 /Release/
 /Debug/
 
-# CMake
-CMakeFiles/
-CMakeCache.txt
-cmake_install.cmake
-Makefile
-
 # VS Code settings
 .vscode/
 *.code-workspace
