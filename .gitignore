@@ -1,0 +1,51 @@
+# Compiled Object files
+*.o
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Static libraries
+*.lib
+*.a
+
+# Compiled Dynamic libraries
+*.dll
+*.so
+*.dylib
+
+# Executables
+*.exe
+*.out
+*.app
+main
+nimbus
+
+# Build and debug folders
+/build/
+/bin/
+/debug/
+/dist/
+/Release/
+/Debug/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# VS Code settings
+.vscode/
+*.code-workspace
+
+# Mac OS metadata files
+.DS_Store
+
+# Other
+*.log
+*.tmp
+*.swp
+*~
+# Ignore by-products of testing
+test_httpserver
